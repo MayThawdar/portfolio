@@ -224,12 +224,12 @@ img
   padding-top: 60px;
   padding-bottom: 70px;
 }
-.hero h1
+.hero h2
 {
   margin-bottom: 22px;
-  font-size: clamp(38px, 5vw, 60px);
+  font-size: clamp(25px, 1vw, 35px);
   line-height: 1.12;
-  letter-spacing: -2.5px;
+  letter-spacing: 1.0px;
 }
 .hero-lead
 {
@@ -844,7 +844,7 @@ Keep the two-column layout while there is enough room.
 }
 .hero-photo
 {
-  max-width: 340px;
+  max-width: 320px;
   justify-self: end;
 }
 .hero-photo img
